@@ -1,9 +1,10 @@
 %-------------------------------------------------------------------------------
 % CONFIGURATIONS
 %-------------------------------------------------------------------------------
-% A4 paper size by default, use 'letterpaper' for US letter
 
+% A4 paper size by default, use 'letterpaper' for US letter
 \documentclass[11pt, a4paper]{russell}
+\usepackage{xifthen}
 
 % Configure page margins with geometry
 \geometry{left=1.4cm, top=.5cm, right=1.4cm, bottom=0.8cm, footskip=.5cm}
@@ -31,7 +32,6 @@
 % If you would like to change the social information separator from a pipe (|) to something else
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
-
 %-------------------------------------------------------------------------------
 %	PERSONAL INFORMATION
 %	Comment any of the lines below if they are not required
@@ -42,26 +42,12 @@
 % \position{Software Engineer{\enskip\cdotp\enskip}Computer Scientist}
 % \address{Forlì, Italia}
 
-% \mobile{+39 375 526 4175}
+\mobile{+39 375 526 4175}
 \email{elvisperlika29@gmail.com}
 %\dateofbirth{January 1st, 1970}
 %\homepage{www.posquit0.com} 
 \github{github.com/elvisperlika}
 \linkedin{linkedin.com/elvisperlika}
-% \gitlab{gitlab-id}
-% \stackoverflow{SO-id}{SO-name}
-% \twitter{@twit}
-% \skype{skype-id}
-% \reddit{reddit-id}
-% \medium{madium-id}
-% \kaggle{kaggle-id}
-% \googlescholar{googlescholar-id}{name-to-display}
-%% \firstname and \lastname will be used
-% \googlescholar{googlescholar-id}{}
-% \extrainfo{extra information}
-
-% \quote{``Simplicity is deceptively complicated."}
-
 
 %-------------------------------------------------------------------------------
  %	BIBLIOGRAPHY
@@ -86,6 +72,7 @@
 %	CV/RESUME CONTENT
 %	Each section is imported separately, open each file in turn to modify content
 %-------------------------------------------------------------------------------
+
 % \input{cv/summary.tex}
 \input{cv/education.tex}
 \input{cv/projects.tex}
@@ -95,4 +82,5 @@
 
 \vspace*{\fill}
 %-------------------------------------------------------------------------------
+
 \end{document}
