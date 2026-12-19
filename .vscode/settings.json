@@ -1,4 +1,14 @@
 {
+  "latex-workshop.latex.recipes": [
+    { "name": "Tectonic", "tools": ["tectonic"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic",
+      "command": "/usr/local/bin/tectonic",
+      "args": ["--untrusted", "--synctex", "--keep-logs", "%DOC_EXT%"]
+    }
+  ],
   "cSpell.words": [
     "ANTLR"
   ]
