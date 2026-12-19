@@ -3,8 +3,8 @@
 <table align="center" width="100%">
   <thead>
     <tr>
-      <th width="50%" align="center">English</th>
-      <th width="50%" align="center">Italian</th>
+      <th width="50%" align="center">🇬🇧 English</th>
+      <th width="50%" align="center">🇮🇹 Italian</th>
     </tr>
   </thead>
   <tbody>
