@@ -1,6 +1,6 @@
 {
   "latex-workshop.latex.recipes": [
-    { "name": "Tectonic (IT + EN)", "tools": ["tectonic-it", "tectonic-en"] }
+    { "name": "Tectonic (IT + EN + FR)", "tools": ["tectonic-it", "tectonic-en", "tectonic-fr"] }
   ],
   "latex-workshop.latex.tools": [
     {
@@ -12,6 +12,11 @@
       "name": "tectonic-en",
       "command": "/usr/local/bin/tectonic",
       "args": ["--untrusted", "--synctex", "--keep-logs", "%DIR%/resume-en.tex"]
+    },
+    {
+      "name": "tectonic-fr",
+      "command": "/usr/local/bin/tectonic",
+      "args": ["--untrusted", "--synctex", "--keep-logs", "%DIR%/resume-fr.tex"]
     }
   ],
   "cSpell.words": [
