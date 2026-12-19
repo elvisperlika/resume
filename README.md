@@ -1,19 +1,30 @@
 # Elvis Perlika · CV
 
-| Lingua / Language | PDF |
-| --- | --- |
-| Italiano | [Scarica il CV](https://elvisperlika.github.io/resume/resume-it.pdf) |
-| English | [Download the CV](https://elvisperlika.github.io/resume/resume-en.pdf) |
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="center">English</th>
+      <th width="50%" align="center">Italian</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://elvisperlika.github.io/resume/resume-en.pdf">Download English CV (PDF)</a></td>
+      <td align="center"><a href="https://elvisperlika.github.io/resume/resume-it.pdf">Download Italian CV (PDF)</a></td>
+    </tr>
+  </tbody>
+</table>
 
-Le due versioni condividono il modello `resume.tex` e i contenuti in `cv/`.
-Per aggiornare un testo, modifica la coppia `\cvtext{italiano}{English}`.
+## Edit and build
 
-Con Tectonic puoi compilare entrambe le versioni da VS Code con la ricetta
-**Tectonic (IT + EN)** oppure da terminale.
+Both versions share the layout in `resume.tex` and the content in `cv/`.
+Use `\cvtext{Italian}{English}` for translated text. Edit shared details, such as links and technologies, once.
+
+With [Tectonic](https://tectonic-typesetting.github.io/) installed, run the **Tectonic (IT + EN)** recipe in VS Code or build both PDFs from the repository root:
 
 ```sh
-tectonic --untrusted resume-it.tex
 tectonic --untrusted resume-en.tex
+tectonic --untrusted resume-it.tex
 ```
 
-A ogni push su `main`, GitHub Actions ricompila e pubblica entrambi i PDF su GitHub Pages.
+Every push to `main` triggers GitHub Actions to rebuild both PDFs and publish them to GitHub Pages.
