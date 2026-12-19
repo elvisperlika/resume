@@ -4,6 +4,14 @@
 
 % A4 paper size by default, use 'letterpaper' for US letter
 \documentclass[11pt, a4paper]{russell}
+
+% \cvtext{italiano}{English}
+\ifdefined\cvEnglish
+  \newcommand{\cvtext}[2]{#2}
+\else
+  \newcommand{\cvtext}[2]{#1}
+\fi
+
 \usepackage{xifthen}
 
 % Configure page margins with geometry
